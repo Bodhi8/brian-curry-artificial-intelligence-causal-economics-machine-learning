@@ -2,9 +2,9 @@
 
 **AI Strategist · Marketing Economist · Applied Researcher**
 
-I help organizations move beyond dashboards toward causal understanding—connecting marketing investment to outcomes, operational decisions to economic value, and AI adoption to competitive advantage.
+My research moves analytics beyond dashboards toward causal understanding: connecting marketing investment to outcomes, operational decisions to economic value, and AI adoption to competitive advantage.
 
-🔬 **Founder, [Vector1 Research](https://vector1.ai)** — Independent lab advancing marketing economics, causal inference, and cognitive AI systems.
+🔬 **Research lead, [Vector1](https://vector1.ai)**: an agentic research lab with one human and many AI agents, run on proprietary operating and research systems, working on causal inference, econometrics and AI economics.
 
 ---
 
@@ -12,7 +12,7 @@ I help organizations move beyond dashboards toward causal understanding—connec
 
 | Project | Description |
 |---------|-------------|
-| [**Papilon**](https://github.com/Bodhi8/papilon) | Open-source marketing analytics & simulation platform |
+| [**Papilon**](https://github.com/Bodhi8/papilon) | Open-source complex systems framework for Bayesian marketing mix modeling |
 | [**Memory-Node Encapsulation**](https://github.com/Bodhi8/Memory-Node-Encapsulation-MNE-Artificial-Episodic-Memory-and-Cognitive-AI-Reasoning) | Cognitive AI architecture for artificial episodic memory |
 | [**The Autonomy Economy**](https://github.com/Bodhi8/autonomy-economy) | Macroeconomic framework for AI-driven transformation |
 
