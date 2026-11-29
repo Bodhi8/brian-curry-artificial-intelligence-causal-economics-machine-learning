@@ -8,7 +8,7 @@ This document provides an overview of active research projects, publications, an
 
 ## Active Research Projects
 
-### 1. Papilon — Marketing Analytics & Simulation Platform
+### 1. Papilon: Marketing Analytics & Simulation Platform
 
 **Repository:** [github.com/Bodhi8/papilon](https://github.com/Bodhi8/papilon)
 
@@ -32,7 +32,7 @@ Papilon is an open-source platform for marketing analytics and simulation, desig
 
 ---
 
-### 2. Memory-Node Encapsulation (MNE) — Cognitive AI Architecture
+### 2. Memory-Node Encapsulation (MNE): Cognitive AI Architecture
 
 **Repository:** [github.com/Bodhi8/Memory-Node-Encapsulation-MNE-Artificial-Episodic-Memory-and-Cognitive-AI-Reasoning](https://github.com/Bodhi8/Memory-Node-Encapsulation-MNE-Artificial-Episodic-Memory-and-Cognitive-AI-Reasoning)
 
@@ -42,12 +42,12 @@ Papilon is an open-source platform for marketing analytics and simulation, desig
 Memory-Node Encapsulation (MNE) is a novel data structure and cognitive architecture enabling artificial intelligence systems to develop genuine episodic memory. Unlike traditional RAG systems that fragment memories into text chunks, or embeddings that compress meaning while discarding context, MNE captures complete experiential memories as multidimensional objects.
 
 **Architecture Components:**
-- **NeoCortex-M** — Core memory architecture
-- **Holistic Experience Capture** — Complete memories with sensory data, emotional weight, temporal context
-- **Autobiographical Causality** — Learning causal relationships through direct experience
-- **Dynamic Graph Relationships** — Typed connections (causal, temporal, semantic, contradictory, confirmatory)
-- **Memory Consolidation** — Sleep-like processes strengthening patterns and pruning connections
-- **Cognitive Retrieval** — Relevance-weighted memory access mimicking human recall
+- **NeoCortex-M**: Core memory architecture
+- **Holistic Experience Capture**: Complete memories with sensory data, emotional weight, temporal context
+- **Autobiographical Causality**: Learning causal relationships through direct experience
+- **Dynamic Graph Relationships**: Typed connections (causal, temporal, semantic, contradictory, confirmatory)
+- **Memory Consolidation**: Sleep-like processes strengthening patterns and pruning connections
+- **Cognitive Retrieval**: Relevance-weighted memory access mimicking human recall
 
 **Benchmark Results:**
 
@@ -65,7 +65,7 @@ Memory-Node Encapsulation (MNE) is a novel data structure and cognitive architec
 
 ---
 
-### 3. The Autonomy Economy — Macroeconomic Policy Framework
+### 3. The Autonomy Economy: Macroeconomic Policy Framework
 
 **Repository:** [github.com/Bodhi8/autonomy-economy](https://github.com/Bodhi8/autonomy-economy)
 
@@ -75,14 +75,14 @@ Memory-Node Encapsulation (MNE) is a novel data structure and cognitive architec
 A comprehensive economic framework for post-employment civilization powered by AI and automation. Rather than treating AI-driven labor displacement as a problem to resist, the framework provides a complete technical model for ensuring human prosperity through collective ownership of automated production, intelligent distribution mechanisms, and structural economic redesign.
 
 **Key Model Components:**
-- **Universal Autonomy Dividend** — $82,000/year nominal → $219,000 real purchasing power by 2040
-- **Price Deflation Modeling** — 58% projected price deflation across consumer goods
-- **Merit Multiplier System** — Incentive structures without extractive concentration
-- **Government Automation Analysis** — 88% federal workforce reduction with improved service
-- **Full Economic Simulation** — Python-based scenario modeling and policy analysis
+- **Universal Autonomy Dividend**: $82,000/year nominal → $219,000 real purchasing power by 2040
+- **Price Deflation Modeling**: 58% projected price deflation across consumer goods
+- **Merit Multiplier System**: Incentive structures without extractive concentration
+- **Government Automation Analysis**: 88% federal workforce reduction with improved service
+- **Full Economic Simulation**: Python-based scenario modeling and policy analysis
 
 **Critical Insight (v2.0):**
-Automation creates compound prosperity through simultaneous productivity gains AND price deflation—projecting 5-6x prosperity improvement rather than the 2-3x typically modeled.
+Automation creates compound prosperity through simultaneous productivity gains AND price deflation, projecting 5-6x prosperity improvement rather than the 2-3x typically modeled.
 
 **Technical Stack:** Python, NumPy, Pandas, simulation frameworks
 
