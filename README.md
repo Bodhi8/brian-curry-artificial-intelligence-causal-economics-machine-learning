@@ -1,8 +1,8 @@
 # Brian James Curry
 
-**Applied Data Scientist · Research Lead, Vector 1 · Kansas City**
+**Applied Data Scientist · Research Lead, Vector1 · Kansas City**
 
-Brian James Curry, applied data scientist and research lead at Vector 1 in Kansas City. My work spans AI and machine learning, agentic systems, econometrics and causal inference, as research and applied science across marketing, energy, healthcare and commodities. Open-source tools include marketing mix modeling ([Papilon](https://github.com/Bodhi8/papilon)) and causal discovery and simulation ([PyCausalSim](https://github.com/Bodhi8/pycausalsim)). Every method is checked on data where the right answer is known. Research and demos: [vector1.ai](https://vector1.ai).
+Brian James Curry, applied data scientist and research lead at Vector1 in Kansas City, an agentic research lab with one human and many AI agents, run on proprietary operating and research systems in place of a traditional org chart. My work spans AI and machine learning, agentic systems, econometrics, causal inference and AI economics, as research and applied science across marketing, energy, healthcare and commodities. Its work includes Gedanken Galaxy (patent pending), a searchable graph of commodity forecasting models, and the open-source tools [Papilon](https://github.com/Bodhi8/papilon), a complex systems framework for Bayesian marketing mix modeling, and [PyCausalSim](https://github.com/Bodhi8/pycausalsim), for causal discovery and simulation. Every method is checked on data where the right answer is known. Research and demos: [vector1.ai](https://vector1.ai).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-brianjamescurry-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/brianjamescurry/)
 [![Medium](https://img.shields.io/badge/Medium-@brian--curry--research-black?style=flat&logo=medium)](https://medium.com/@brian-curry-research)
@@ -24,7 +24,7 @@ It applies **economic thinking** and **causal inference** to the questions that 
 ## Research & Open Source
 
 ### [Papilon](https://github.com/Bodhi8/papilon)
-Open-source platform for marketing analytics and simulation. Modules for causal inference, media mix optimization, and system dynamics modeling, enabling simulation-driven strategic planning.
+Open-source complex systems framework for Bayesian marketing mix modeling and simulation. Modules for causal inference, media mix optimization, and system dynamics modeling, enabling simulation-driven strategic planning.
 
 ### [Memory-Node Encapsulation (MNE)](https://github.com/Bodhi8/Memory-Node-Encapsulation-MNE-Artificial-Episodic-Memory-and-Cognitive-AI-Reasoning)
 Novel cognitive AI architecture enabling artificial episodic memory. Unlike traditional RAG systems, MNE captures complete experiential memories as multidimensional objects with semantic content, emotional valence, and graph-based relational links.
@@ -84,7 +84,7 @@ Led data science, analytics, and marketing strategy initiatives across major ent
 
 ## Contact
 
-- **Research:** [Vector 1](https://vector1.ai) · brian@vector1.ai
+- **Research:** [Vector1](https://vector1.ai) · brian@vector1.ai
 - **LinkedIn:** [linkedin.com/in/brianjamescurry](https://www.linkedin.com/in/brianjamescurry/)
 - **Medium:** [@brian-curry-research](https://medium.com/@brian-curry-research)
 
