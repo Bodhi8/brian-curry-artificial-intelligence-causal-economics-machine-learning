@@ -154,11 +154,11 @@ If referencing this work in academic or professional contexts:
 ## Contact
 
 **Brian Curry**  
-Founder & Principal Researcher, Vector1 Research
+Research lead, Vector1, an agentic research lab with one human and many AI agents
 
 - **Email:** brian@vector1.ai
 - **Website:** [vector1.ai](https://vector1.ai)
-- **LinkedIn:** [linkedin.com/in/briancurry](https://linkedin.com/in/briancurry)
+- **LinkedIn:** [linkedin.com/in/brianjamescurry](https://www.linkedin.com/in/brianjamescurry/)
 - **Medium:** [@brian-curry-research](https://medium.com/@brian-curry-research)
 
 ---
