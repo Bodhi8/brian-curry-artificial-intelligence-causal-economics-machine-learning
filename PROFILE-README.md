@@ -20,7 +20,7 @@ My research moves analytics beyond dashboards toward causal understanding: conne
 
 ### 💼 Enterprise Experience
 
-Data science & analytics leadership across **Koch Industries** ($125B) · **Tractor Supply** ($14B) · **Vail Resorts** ($3B) · **Hallmark** · **Garmin** · **AT&T**
+Data science & analytics leadership across major enterprises from $4 billion to $125 billion in commodities, agriculture and energy, retail, hospitality, consumer products, consumer electronics and telecom.
 
 ---
 

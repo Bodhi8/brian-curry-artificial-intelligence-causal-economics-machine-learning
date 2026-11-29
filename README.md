@@ -45,16 +45,16 @@ Comprehensive macroeconomic framework for post-employment civilization powered b
 
 ## Enterprise Experience
 
-Led data science, analytics, and marketing strategy initiatives across major enterprises:
+Led data science, analytics, and marketing strategy initiatives across major enterprises from $4 billion to $125 billion:
 
-| Organization | Scale | Focus |
-|--------------|-------|-------|
-| Koch Industries | $125B | Predictive modeling, ML, experimentation |
-| Tractor Supply | $14B | Marketing data science, analytics architecture |
-| Vail Resorts | $3B | Marketing analytics, ML, paid media optimization |
-| Hallmark | $4B | Digital strategy, analytics, search |
-| Garmin | Global | Search strategy, analytics, international markets |
-| AT&T | Enterprise | Search product strategy, analytics |
+| Industry | Focus |
+|----------|-------|
+| Commodities, agriculture and energy | Predictive modeling, ML, experimentation |
+| Specialty retail | Marketing data science, analytics architecture |
+| Travel and hospitality | Marketing analytics, ML, paid media optimization |
+| Consumer products | Digital strategy, analytics, search |
+| Consumer electronics | Search strategy, analytics, international markets |
+| Telecommunications | Search product strategy, analytics |
 
 ---
 
